@@ -15,6 +15,7 @@
 # reviewer has been admiring himself the entire time.
 import os
 
+# The punchline lands because the compliment undercuts the complaint: the dog rates his own reflection one star while confessing he likes looking at it.
 ENTRY = (
     "1 star. The dog in the bathroom mirror copies everything I do "
     "and has never shared a single treat. He is also very handsome."
